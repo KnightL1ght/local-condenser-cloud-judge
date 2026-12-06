@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "condense-judge"
+version = "0.1.0"
+description = "General-purpose Hybrid Local-Condenser + Cloud-Judge LLM framework. Your raw data never leaves your storage."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "KnightL1ght", email = "KnightL1ght@users.noreply.github.com" },
+]
+keywords = [
+    "llm",
+    "privacy",
+    "local-first",
+    "hybrid-ai",
+    "token-optimization",
+    "structured-extraction",
+    "taguchi",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.scripts]
+condense-judge = "condense_judge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["condense_judge*"]
